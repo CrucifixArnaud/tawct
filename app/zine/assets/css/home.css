@@ -78,8 +78,12 @@ section h2 {
 
 footer {
     margin: 4rem auto 0;
-    display: flex;
-    align-items: center;
+    text-align: center;
+
+    @media screen and (min-width: 480px) {
+        display: flex;
+        align-items: center;
+    }
 }
 
 .footer-nav {
