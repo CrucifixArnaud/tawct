@@ -4,8 +4,7 @@
   $picturesCount = 0;
 ?>
 <!doctype html>
-<!--[if lte IE 8]> <html class="no-js lt-e8" lang="en"> <![endif]-->
-<!--[if !IE]><!--> <html lang="en" class="no-js"> <!--<![endif]-->
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
 
