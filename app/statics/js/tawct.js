@@ -22,7 +22,6 @@ window.onload = function() {
   // Check scroll
   checkScroll();
   // remove class
-  document.body.className = document.body.className.replace('no-js','');
   gallery.classList.remove('cf');
 };
 
