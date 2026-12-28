@@ -31,7 +31,10 @@
   <div id="global">
     <header>
       <h1><a class="link-about" href="#about">The Amazing Wc Tour</a></h1>
-      <a class="link-about" href="#about">About</a>
+      <nav>
+        <a class="link-about" href="#about">About</a>
+        <a class="" href="/zine">Zine</a>
+      </div>
     </header>
     <ul id="gallery" class="cf"><?php
       $d = opendir($dir);

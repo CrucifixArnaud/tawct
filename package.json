@@ -21,6 +21,7 @@
   "scripts": {
     "build:css": "postcss app/statics/css/styles.css -o dist/statics/css/styles.css",
     "build:js": "rollup -c",
-    "build": "npm run build:js && npm run build:css"
+    "build:zine": "rm -rf dist/zine && cp -r app/zine dist/zine",
+    "build": "npm run build:js && npm run build:css && npm run build:zine"
   }
 }

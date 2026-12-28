@@ -1,0 +1,17 @@
+:root {
+    --debug: true;
+
+    --page-margin: 2cm;
+    --page-width: 297mm;
+    --page-height: 297mm;
+
+    --color-primary: #ff0066;
+    --color-web-primary: hsl(333deg 100% 44%);
+
+    --crop-marks-size: 7mm;
+    --bleed: 5mm;
+
+    --crop: calc(var(--crop-marks-size) + var(--bleed));
+    --paper-width: calc(var(--page-width) + ( var(--crop) * 2 ));
+    --paper-height: calc(var(--page-height) + ( var(--crop) * 2 ));
+}

@@ -1,0 +1,21 @@
+/* DEBUG */
+
+.debug {
+    display: block !important;
+    font-size: 24pt;
+    z-index: 1000;
+    position: absolute;
+    color: white;
+    background: black;
+    padding: 1rem;
+}
+
+.page {
+    background: #fca6ca;
+    border: 1px solid blue;
+}
+
+.paper {
+    border: 1px solid red;
+    background: #aaad8f;
+}

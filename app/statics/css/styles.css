@@ -85,9 +85,9 @@ h1 a {
   transition: background .2s ease;
 }
 
-header > a {
-  color: var(--color-header-text);
-  text-decoration: none;
+header nav {
+  display: flex;
+  align-items: center;
   font-size: 1.3rem;
   position: fixed;
   right: 0;
@@ -96,11 +96,29 @@ header > a {
   padding: .5rem;
 }
 
+header nav a {
+  color: var(--color-header-text);
+  text-decoration: none;
+
+  &::after {
+    display: inline;
+    content: "-";
+    padding: 0 .5rem;
+  }
+
+  &:last-child::after {
+    display: none;
+  }
+}
+
 header a:hover,
 header a:focus,
 header a:active {
   color: var(--color-title-hover);
-  cursor: help;
+}
+
+.link-about {
+    cursor: help;
 }
 
 @supports (background-clip: text) or (text-fill-color: transparent) or (-moz-text-fill-color: transparent) or (-webkit-text-fill-color: transparent) {
